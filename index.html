@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suivi de colis - La Poste</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images.png" type="image/x-icon">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <img src="images.png" alt="La Poste Logo">
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Suivez votre colis</h1>
+        <p>Votre colis est en attente de livraison. Veuillez confirmer vos informations pour organiser la livraison.</p>
+
+        <form id="trackingForm">
+            <div class="form-group">
+                <label for="trackingNumber">Numéro de suivi :</label>
+                <input type="text" id="trackingNumber" placeholder="Ex : 8J123456789FR" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Adresse e-mail :</label>
+                <input type="email" id="email" placeholder="votre@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Numéro de téléphone :</label>
+                <input type="tel" id="phone" placeholder="0612345678" required>
+            </div>
+
+            <button type="submit">Confirmer la livraison</button>
+        </form>
+
+        <!-- <div class="warning">
+            ⚠️ <strong>Démonstration éducative</strong> : Cette page est une simulation de phishing créée par Arthur Vignolle pour un oral sur la cybersécurité.
+            <strong>Ne saisissez jamais vos vraies informations ici.</strong>
+        </div> -->
+    </div>
+
+    <div class="footer">
+        <p>La Poste - Groupe La Poste © 2026</p>
+    </div>
+
+    <script>
+        document.getElementById('trackingForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert("⚠️ Démonstration : Vos informations personnelles auraient été volées dans une vraie attaque de phishing. " +
+                  "Les entreprises comme La Poste ne demandent jamais vos informations sensibles par e-mail ou via des liens non sécurisés.");
+        });
+    </script>
+</body>
+</html>
